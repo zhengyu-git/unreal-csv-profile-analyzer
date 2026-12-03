@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+work/
+*.lnk
+*.csv
+*.csv.gz
+*.profile-session.json
+Comparison_*.xlsx
+Comparison_*.png
+性能对比_*.xlsx
+性能对比_*.png
